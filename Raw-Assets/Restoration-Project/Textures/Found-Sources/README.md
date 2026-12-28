@@ -1,0 +1,1 @@
+This directory containts links-files to found DVloper textures used in Slenderman Rise Again.

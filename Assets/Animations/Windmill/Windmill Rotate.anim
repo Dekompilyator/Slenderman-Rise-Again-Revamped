@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: Windmill Rotate
+  m_AnimationType: 1
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -0.6758263, y: 0.003989377, z: -0.0043507037, w: 0.7370373}
+        inSlope: {x: -0.00025570393, y: -0.18226406, z: 0.1987721, w: 0.00028073785}
+        outSlope: {x: -0.00025570393, y: -0.18226406, z: 0.1987721, w: 0.00028073785}
+        tangentMode: 0
+      - time: 1.6333334
+        value: {x: -0.6130151, y: -0.28455153, z: 0.31032398, w: 0.6685372}
+        inSlope: {x: 0.07673986, y: -0.16532035, z: 0.1802938, w: -0.08368947}
+        outSlope: {x: 0.07673986, y: -0.16532035, z: 0.1802938, w: -0.08368947}
+        tangentMode: 0
+      - time: 3.266667
+        value: {x: -0.43317106, y: -0.5187678, z: 0.56575364, w: 0.47240427}
+        inSlope: {x: 0.13990371, y: -0.11682015, z: 0.12739968, w: -0.15257493}
+        outSlope: {x: 0.13990371, y: -0.11682015, z: 0.12739968, w: -0.15257493}
+        tangentMode: 0
+      - time: 4.9333334
+        value: {x: -0.16474335, y: -0.6554516, z: 0.7148171, w: 0.1796645}
+        inSlope: {x: 0.17676489, y: -0.044428155, z: 0.048452362, w: -0.19277479}
+        outSlope: {x: 0.17676489, y: -0.044428155, z: 0.048452362, w: -0.19277479}
+        tangentMode: 0
+      - time: 6.566667
+        value: {x: 0.13045533, y: -0.6631279, z: 0.7231887, w: -0.14227092}
+        inSlope: {x: 0.17883477, y: 0.035181675, z: -0.038368143, w: -0.19503209}
+        outSlope: {x: 0.17883477, y: 0.035181675, z: -0.038368143, w: -0.19503209}
+        tangentMode: 0
+      - time: 8.233334
+        value: {x: 0.4056241, y: -0.54057956, z: 0.5895409, w: -0.44236225}
+        inSlope: {x: 0.14578447, y: 0.10938952, z: -0.119296715, w: -0.15898809}
+        outSlope: {x: 0.14578447, y: 0.10938952, z: -0.119296715, w: -0.15898809}
+        tangentMode: 0
+      - time: 9.866667
+        value: {x: 0.5973978, y: -0.31602696, z: 0.34465018, w: -0.65150535}
+        inSlope: {x: 0.08522728, y: 0.16111016, z: -0.17570183, w: -0.09294669}
+        outSlope: {x: 0.08522728, y: 0.16111016, z: -0.17570183, w: -0.09294669}
+        tangentMode: 0
+      - time: 11.500001
+        value: {x: 0.6751203, y: -0.031140145, z: 0.033960573, w: -0.7362673}
+        inSlope: {x: 0.008397993, y: 0.18206754, z: -0.19855778, w: -0.009158846}
+        outSlope: {x: 0.008397993, y: 0.18206754, z: -0.19855778, w: -0.009158846}
+        tangentMode: 0
+      - time: 11.666667
+        value: {x: 0.67583764, y: -0.00077394204, z: 0.0008440396, w: -0.73704964}
+        inSlope: {x: 0.0010264077, y: 0.18225728, z: -0.19876471, w: -0.0011193923}
+        outSlope: {x: 0.0010264077, y: 0.18225728, z: -0.19876471, w: -0.0011193923}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: WindMillFan
+  m_CompressedRotationCurves: []
+  m_PositionCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: -1.037688E-10, y: 1.515537, z: 0.3335102}
+        inSlope: {x: -0, y: -0, z: -0}
+        outSlope: {x: -0, y: -0, z: -0}
+        tangentMode: 0
+      - time: 0.033333335
+        value: {x: -1.037688E-10, y: 1.515537, z: 0.3335102}
+        inSlope: {x: -0, y: -0, z: -0}
+        outSlope: {x: -0, y: -0, z: -0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: WindMillFan
+  m_ScaleCurves:
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - time: 0
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      - time: 11.666667
+        value: {x: 1, y: 1, z: 1}
+        inSlope: {x: 0, y: 0, z: 0}
+        outSlope: {x: 0, y: 0, z: 0}
+        tangentMode: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+    path: WindMillFan
+  m_FloatCurves: []
+  m_PPtrCurves: []
+  m_SampleRate: 30
+  m_WrapMode: 2
+  m_Bounds:
+    m_Center: {x: 9.298325E-06, y: 1.515528, z: 0.40796876}
+    m_Extent: {x: 1.0109334, y: 1.0109463, z: 0.07514107}
+  m_ClipBindingConstant:
+    genericBindings: []
+    pptrCurveMapping: []
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_StartTime: 0
+    m_StopTime: 1
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_Events: []
