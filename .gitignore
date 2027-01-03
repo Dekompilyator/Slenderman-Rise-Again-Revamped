@@ -41,5 +41,4 @@ sysinfo.txt
 *.app
 crashlytics-build.properties
 *.csproj
-Assembly-CSharp-Editor.csproj
-Assembly-CSharp.csproj
+*.dwlt
